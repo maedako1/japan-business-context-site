@@ -1,0 +1,67 @@
+Create a modern executive-level landing page presentation for an Italian HQ CFO to understand Japan business context and financial uniqueness.
+
+The presentation should be visually modern, concise, and easy to understand for non-Japanese executives.
+
+Focus on practical business implications rather than generic cultural explanations.
+
+Include the following sections:
+
+1. Japan Business Environment
+- Mature and low-growth market
+- Inflation transition after decades of deflation
+- High customer expectations for quality and service
+- Long-term relationship-oriented business culture
+- Slow but stable market dynamics
+- Risk aversion and strong compliance mindset
+
+2. Communication & Decision-Making Style
+- Consensus-driven decision making (“Nemawashi” / Ringi)
+- Indirect communication style
+- Importance of trust and relationship building
+- Preference for detailed preparation before execution
+- Challenges for European-style fast decision making
+- Importance of alignment before meetings
+
+3. Financial & Operational Uniqueness in Japan
+- Strong focus on cash collection and payment discipline
+- Customer retention prioritized over short-term profitability
+- Difficulty of price increases despite inflation
+- High sensitivity to reputation and quality issues
+- Conservative forecasting culture
+- Inventory strategy prioritizing supply stability over efficiency
+- FX volatility impact on imported goods and margins
+- Heavy documentation and audit expectations
+- Capex approval processes and cautious investment mindset
+
+4. Finance Team Role in Japan
+- Finance as business partner and translator between HQ and local operations
+- Need to balance global governance and local business reality
+- Importance of cross-functional coordination
+- Supporting consensus building internally
+- Managing local compliance and operational risks
+
+5. Typical Challenges Between HQ and Japan
+- HQ expecting faster execution
+- Japan preferring risk mitigation and alignment first
+- Gap in communication transparency
+- Differences in escalation style
+- Forecast accuracy vs business uncertainty
+- Different perceptions of accountability and ownership
+
+6. Key Takeaways for HQ Leadership
+- Japan moves slower but minimizes operational risk
+- Trust is often more important than short-term optimization
+- Relationship continuity can outweigh quarterly performance
+- Successful management requires patience, context, and local empowerment
+
+Design Requirements:
+- Premium consulting-style design (McKinsey / BCG / Deloitte inspired)
+- Minimal text with strong visual storytelling
+- Use clean infographics, modern icons, and executive dashboard style
+- Include Japan-specific visuals subtly (not stereotypical tourism images)
+- Use colors suitable for CFO/executive audience: white, navy, charcoal, muted red
+- Tone should be professional, strategic, and globally business-oriented
+
+The output should feel like an executive briefing page for global leadership.
+
+

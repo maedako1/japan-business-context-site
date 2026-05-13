@@ -1,0 +1,5 @@
+# Drag-and-drop this folder in Netlify UI, or connect the repo.
+# Static single-page site at repo root.
+
+[build]
+  publish = "."

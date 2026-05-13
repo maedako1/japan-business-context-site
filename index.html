@@ -1,0 +1,1071 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Japan Business Context — Executive Briefing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy: #0c1f33;
+      --navy-soft: #142a44;
+      --charcoal: #1e2937;
+      --slate: #4b5567;
+      --mist: #eef1f6;
+      --paper: #fafbfc;
+      --white: #ffffff;
+      --accent: #b4353a;
+      --accent-soft: rgba(180, 53, 58, 0.12);
+      --line: rgba(12, 31, 51, 0.08);
+      --max: 1180px;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "IBM Plex Sans", system-ui, sans-serif;
+      background: var(--paper);
+      color: var(--charcoal);
+      line-height: 1.45;
+      font-size: 18px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrap {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Hero */
+    .hero {
+      background: var(--navy);
+      color: var(--paper);
+      padding: 52px 0 56px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(115deg, transparent 40%, rgba(180, 53, 58, 0.06) 100%),
+        radial-gradient(ellipse 80% 60% at 85% 20%, rgba(255, 255, 255, 0.06), transparent);
+      pointer-events: none;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 32px;
+      align-items: end;
+      position: relative;
+      z-index: 1;
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .eyebrow {
+      font-size: 12px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      font-weight: 600;
+      color: rgba(250, 251, 252, 0.72);
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-family: Fraunces, Georgia, serif;
+      font-weight: 600;
+      font-size: clamp(2.15rem, 4.2vw, 3rem);
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      margin-bottom: 14px;
+    }
+
+    .hero-lede {
+      font-size: 1.15rem;
+      max-width: 540px;
+      color: rgba(250, 251, 252, 0.9);
+      font-weight: 400;
+      line-height: 1.42;
+    }
+
+    .hero-panel {
+      background: var(--navy-soft);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 18px 20px;
+      border-radius: 4px;
+    }
+
+    .hero-panel h2 {
+      font-size: 13px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      font-weight: 600;
+      color: rgba(250, 251, 252, 0.65);
+      margin-bottom: 12px;
+    }
+
+    .kpi-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+
+    @media (max-width: 520px) {
+      .kpi-row {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .kpi {
+      padding: 12px 12px 10px;
+      background: rgba(0, 0, 0, 0.18);
+      border-radius: 3px;
+      border: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .kpi strong {
+      display: block;
+      font-family: Fraunces, Georgia, serif;
+      font-size: 1.45rem;
+      font-weight: 600;
+      color: var(--white);
+      margin-bottom: 2px;
+    }
+
+    .kpi span {
+      font-size: 14px;
+      color: rgba(250, 251, 252, 0.74);
+      line-height: 1.35;
+    }
+
+    /* Abstract Japan motif — geometric lattice (non-touristy) */
+    .motif {
+      margin-top: 18px;
+      opacity: 0.85;
+    }
+
+    .motif svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* Nav */
+    .sticky-nav {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(250, 251, 252, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .sticky-nav-inner {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      padding: 10px 0;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .sticky-nav a {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--slate);
+      text-decoration: none;
+      padding: 6px 10px;
+      border-radius: 3px;
+      transition: background 0.2s var(--ease), color 0.2s var(--ease);
+    }
+
+    .sticky-nav a:hover,
+    .sticky-nav a:focus-visible {
+      background: var(--mist);
+      color: var(--navy);
+      outline: none;
+    }
+
+    .brand-mini {
+      font-size: 12px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--navy);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    /* Sections */
+    section {
+      padding: 44px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    section:last-of-type {
+      border-bottom: none;
+    }
+
+    .section-head {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 20px;
+      align-items: start;
+      margin-bottom: 24px;
+    }
+
+    @media (max-width: 720px) {
+      .section-head {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .section-num {
+      font-family: Fraunces, Georgia, serif;
+      font-size: 2.5rem;
+      font-weight: 600;
+      color: var(--accent-soft);
+      background: linear-gradient(135deg, var(--accent) 0%, #7a2428 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      line-height: 1;
+    }
+
+    .section-head h2 {
+      font-family: Fraunces, Georgia, serif;
+      font-size: clamp(1.55rem, 2.6vw, 2rem);
+      font-weight: 600;
+      color: var(--navy);
+      letter-spacing: -0.02em;
+      margin-bottom: 6px;
+    }
+
+    .section-head p.sub {
+      font-size: 17px;
+      color: var(--slate);
+      max-width: 620px;
+      line-height: 1.4;
+    }
+
+    .pill-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(272px, 1fr));
+      gap: 11px;
+    }
+
+    .pill {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      padding: 14px 15px 13px;
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      transition: border-color 0.2s var(--ease);
+    }
+
+    .pill:hover {
+      border-color: rgba(180, 53, 58, 0.28);
+    }
+
+    .icon-box {
+      flex-shrink: 0;
+      width: 38px;
+      height: 38px;
+      border-radius: 3px;
+      background: var(--mist);
+      border: 1px solid var(--line);
+      display: grid;
+      place-items: center;
+      color: var(--navy);
+    }
+
+    .icon-box svg {
+      width: 21px;
+      height: 21px;
+    }
+
+    .pill h3 {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 4px;
+    }
+
+    .pill p {
+      font-size: 15px;
+      color: var(--slate);
+      line-height: 1.38;
+    }
+
+    /* Timeline infographic */
+    .timeline-block {
+      margin-top: 22px;
+      padding: 16px 18px;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 4px;
+    }
+
+    .timeline-block h4 {
+      font-size: 13px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      font-weight: 600;
+      color: var(--slate);
+      margin-bottom: 12px;
+    }
+
+    .timeline {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr auto 1fr;
+      gap: 10px;
+      align-items: center;
+    }
+
+    @media (max-width: 720px) {
+      .timeline {
+        grid-template-columns: 1fr;
+      }
+      .timeline .arrow {
+        transform: rotate(90deg);
+        justify-self: start;
+      }
+    }
+
+    .timeline-phase {
+      padding: 11px 12px;
+      border-radius: 3px;
+      border: 1px solid var(--line);
+      background: var(--paper);
+    }
+
+    .timeline-phase strong {
+      display: block;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 4px;
+    }
+
+    .timeline-phase span {
+      font-size: 14px;
+      color: var(--slate);
+      line-height: 1.38;
+    }
+
+    .arrow {
+      color: var(--accent);
+      font-size: 17px;
+      font-weight: 700;
+      text-align: center;
+    }
+
+    /* Nemawashi diagram */
+    .diagram-wrap {
+      margin-top: 22px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      align-items: stretch;
+    }
+
+    @media (max-width: 900px) {
+      .diagram-wrap {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .diagram-card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      padding: 16px;
+    }
+
+    .diagram-card h4 {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+
+    .ringi-svg {
+      width: 100%;
+      height: auto;
+    }
+
+    .callout {
+      margin-top: 10px;
+      font-size: 15px;
+      color: var(--slate);
+      padding-left: 12px;
+      border-left: 3px solid var(--accent);
+      line-height: 1.38;
+    }
+
+    /* HQ vs Japan */
+    .compare {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-top: 6px;
+    }
+
+    @media (max-width: 720px) {
+      .compare {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .compare-col {
+      padding: 16px 17px;
+      border-radius: 4px;
+      border: 1px solid var(--line);
+      background: var(--white);
+    }
+
+    .compare-col.hq {
+      border-top: 3px solid var(--navy);
+    }
+
+    .compare-col.jp {
+      border-top: 3px solid var(--accent);
+    }
+
+    .compare-col h4 {
+      font-size: 13px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      font-weight: 600;
+      margin-bottom: 10px;
+      color: var(--slate);
+    }
+
+    .compare-col ul {
+      list-style: none;
+    }
+
+    .compare-col li {
+      font-size: 15px;
+      color: var(--charcoal);
+      padding: 8px 0;
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      line-height: 1.35;
+    }
+
+    .compare-col li:last-child {
+      border-bottom: none;
+    }
+
+    .dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      margin-top: 7px;
+      flex-shrink: 0;
+    }
+
+    .hq .dot {
+      background: var(--navy);
+    }
+
+    .jp .dot {
+      background: var(--accent);
+    }
+
+    /* Takeaways */
+    .takeaway-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    @media (max-width: 820px) {
+      .takeaway-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .takeaway {
+      padding: 18px 20px;
+      background: var(--navy);
+      color: var(--paper);
+      border-radius: 4px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .takeaway::after {
+      content: "";
+      position: absolute;
+      inset: auto -30% -40% auto;
+      width: 220px;
+      height: 220px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .takeaway p {
+      font-family: Fraunces, Georgia, serif;
+      font-size: 1.28rem;
+      line-height: 1.38;
+      font-weight: 400;
+      position: relative;
+      z-index: 1;
+    }
+
+    .takeaway span.label {
+      display: block;
+      font-family: "IBM Plex Sans", sans-serif;
+      font-size: 12px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      font-weight: 600;
+      color: rgba(250, 251, 252, 0.55);
+      margin-bottom: 10px;
+      position: relative;
+      z-index: 1;
+    }
+
+    footer {
+      padding: 32px 0 36px;
+      background: var(--mist);
+      border-top: 1px solid var(--line);
+    }
+
+    footer .footer-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 14px;
+      color: var(--slate);
+    }
+
+    footer strong {
+      color: var(--navy);
+      font-weight: 600;
+    }
+
+    /* Slide dots */
+    .progress-nav {
+      position: fixed;
+      right: 18px;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 30;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    @media (max-width: 1100px) {
+      .progress-nav {
+        display: none;
+      }
+    }
+
+    .progress-nav button {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      border: none;
+      background: rgba(12, 31, 51, 0.22);
+      cursor: pointer;
+      padding: 0;
+      transition: transform 0.2s var(--ease), background 0.2s var(--ease);
+    }
+
+    .progress-nav button.active {
+      background: var(--accent);
+      transform: scale(1.35);
+    }
+
+    .progress-nav button:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    @media print {
+      .sticky-nav,
+      .progress-nav {
+        display: none !important;
+      }
+      .hero {
+        padding: 40px 0;
+      }
+      section {
+        padding: 28px 0;
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Executive briefing · Italy HQ perspective</p>
+        <h1>Japan market context for CFO leadership</h1>
+        <p class="hero-lede">
+          Mature market: growth is modest, but inflation is new after decades of deflation — cash and alignment matter most.
+        </p>
+        <div class="motif" aria-hidden="true">
+          <svg viewBox="0 0 600 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0 36h600" stroke="rgba(255,255,255,0.14)" stroke-width="1" />
+            <path d="M40 56V16M80 56V24M120 56V20M160 56V28M200 56V18M240 56V32M280 56V22M320 56V36M360 56V26M400 56V30M440 56V20M480 56V38M520 56V24M560 56V34" stroke="rgba(255,255,255,0.35)" stroke-width="2" stroke-linecap="square" />
+            <rect x="472" y="12" width="116" height="44" stroke="rgba(180,53,58,0.55)" stroke-width="1.5" fill="rgba(180,53,58,0.08)" />
+            <path d="M492 34h76M492 42h52" stroke="rgba(250,251,252,0.45)" stroke-width="1.2" stroke-linecap="square" />
+          </svg>
+        </div>
+      </div>
+      <aside class="hero-panel" aria-labelledby="dashboard-label">
+        <h2 id="dashboard-label">Operating snapshot</h2>
+        <div class="kpi-row">
+          <div class="kpi">
+            <strong>Stable</strong>
+            <span>Demand moves slowly — execution beats macro bets.</span>
+          </div>
+          <div class="kpi">
+            <strong>Cash</strong>
+            <span>Collections and WC rhythm drive the P&amp;L story.</span>
+          </div>
+          <div class="kpi">
+            <strong>Align first</strong>
+            <span>Decisions speed up after quiet consensus — not before.</span>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </header>
+
+  <nav class="sticky-nav" aria-label="Section navigation">
+    <div class="wrap sticky-nav-inner">
+      <span class="brand-mini">Japan Context</span>
+      <div style="display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-end;">
+        <a href="#environment">Environment</a>
+        <a href="#communication">Decisions</a>
+        <a href="#financial">Finance · Ops</a>
+        <a href="#role">Finance role</a>
+        <a href="#challenges">HQ friction</a>
+        <a href="#takeaways">Takeaways</a>
+      </div>
+    </div>
+  </nav>
+
+  <nav class="progress-nav" aria-label="Jump to section">
+    <button type="button" data-target="environment" title="Environment" aria-label="Go to Japan business environment"></button>
+    <button type="button" data-target="communication" title="Decisions" aria-label="Go to communication and decision-making"></button>
+    <button type="button" data-target="financial" title="Finance Ops" aria-label="Go to financial and operational uniqueness"></button>
+    <button type="button" data-target="role" title="Finance role" aria-label="Go to finance team role"></button>
+    <button type="button" data-target="challenges" title="HQ friction" aria-label="Go to HQ and Japan challenges"></button>
+    <button type="button" data-target="takeaways" title="Takeaways" aria-label="Go to key takeaways"></button>
+  </nav>
+
+  <main>
+    <section id="environment">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-num">01</div>
+          <div>
+            <h2>Japan business environment</h2>
+            <p class="sub">Four ideas: slow growth, new inflation, high quality bar, strong controls.</p>
+          </div>
+        </div>
+        <div class="pill-grid">
+          <article class="pill">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 19V5"/><path d="M4 19h16"/><path d="M7 15l3-4 3 2 4-6"/></svg>
+            </div>
+            <div>
+              <h3>Mature, slow-moving market</h3>
+              <p>Share shifts gradually — winning is operational, not “riding the cycle.”</p>
+            </div>
+          </article>
+          <article class="pill">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3v18"/><path d="M5 10l7-5 7 5"/><path d="M5 14l7 5 7-5"/></svg>
+            </div>
+            <div>
+              <h3>Inflation after long deflation</h3>
+              <p>Costs rise before customers accept higher prices — contracts and pass-through need attention.</p>
+            </div>
+          </article>
+          <article class="pill">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M8 12l2.5 2.5L16 9"/></svg>
+            </div>
+            <div>
+              <h3>Trust, quality, relationships</h3>
+              <p>Service and reliability define value; breaks are expensive and slow to repair.</p>
+            </div>
+          </article>
+          <article class="pill">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 12l2 2 4-4"/><path d="M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+            </div>
+            <div>
+              <h3>Strong controls</h3>
+              <p>Compliance is thorough — new moves and exceptions take longer than at HQ speed.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="timeline-block">
+          <h4>Pricing in one line</h4>
+          <div class="timeline">
+            <div class="timeline-phase">
+              <strong>Past</strong>
+              <span>Hard to raise prices; loyalty beat discount wars.</span>
+            </div>
+            <div class="arrow" aria-hidden="true">→</div>
+            <div class="timeline-phase">
+              <strong>Now</strong>
+              <span>Costs and list prices often diverge — watch discounts and channels.</span>
+            </div>
+            <div class="arrow" aria-hidden="true">→</div>
+            <div class="timeline-phase">
+              <strong>Going forward</strong>
+              <span>Clear pricing rules, FX, and contract rhythm beat one-off hikes.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="communication">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-num">02</div>
+          <div>
+            <h2>Communication &amp; decision-making</h2>
+            <p class="sub">Japan aligns quietly before the formal “yes.” Slow is often unfinished consensus — not weakness.</p>
+          </div>
+        </div>
+        <div class="pill-grid">
+          <article class="pill">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="8" cy="9" r="2"/><circle cx="16" cy="9" r="2"/><circle cx="12" cy="16" r="2"/><path d="M10 10l-1 3M14 10l1 3"/></svg>
+            </div>
+            <div>
+              <h3>Nemawashi then Ringi</h3>
+              <p>Stakeholders align off-line first; the stamp formalizes what is already agreed.</p>
+            </div>
+          </article>
+          <article class="pill">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 6h16v12H4z"/><path d="M8 10h8M8 14h5"/></svg>
+            </div>
+            <div>
+              <h3>Read the silence</h3>
+              <p>“No news” often means alignment is still in progress — confirm facts in writing.</p>
+            </div>
+          </article>
+          <article class="pill">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            </div>
+            <div>
+              <h3>Calendar clash with HQ</h3>
+              <p>HQ wants a fast decision; Japan needs time to align — forcing the date breeds rework.</p>
+            </div>
+          </article>
+          <article class="pill">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 12h12M12 6v12"/><circle cx="12" cy="12" r="9"/></svg>
+            </div>
+            <div>
+              <h3>Finance supplies the brief</h3>
+              <p>Early numbers and scenarios shorten alignment — meetings ratify, they rarely invent.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="diagram-wrap">
+          <div class="diagram-card">
+            <h4>Consensus flow</h4>
+            <svg class="ringi-svg" viewBox="0 0 420 200" xmlns="http://www.w3.org/2000/svg" aria-label="Pre-align stakeholders before formal approval">
+              <defs>
+                <marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+                  <path d="M0 0 L8 4 L0 8 z" fill="#b4353a" />
+                </marker>
+              </defs>
+              <rect x="16" y="72" width="110" height="56" rx="3" fill="#fafbfc" stroke="#0c1f3320" />
+              <text x="71" y="104" text-anchor="middle" fill="#1e2937" font-size="13" font-family="IBM Plex Sans, sans-serif">Facts &amp; scenarios</text>
+              <rect x="156" y="24" width="110" height="56" rx="3" fill="#fafbfc" stroke="#0c1f3320" />
+              <text x="211" y="56" text-anchor="middle" fill="#1e2937" font-size="13" font-family="IBM Plex Sans, sans-serif">Nemawashi</text>
+              <rect x="156" y="120" width="110" height="56" rx="3" fill="#fafbfc" stroke="#0c1f3320" />
+              <text x="211" y="152" text-anchor="middle" fill="#1e2937" font-size="13" font-family="IBM Plex Sans, sans-serif">Trade-offs</text>
+              <rect x="296" y="72" width="110" height="56" rx="3" fill="#eef1f6" stroke="#b4353a" stroke-width="1.5" />
+              <text x="351" y="104" text-anchor="middle" fill="#1e2937" font-size="13" font-family="IBM Plex Sans, sans-serif">Ringi approval</text>
+              <path d="M126 100 H146 V52 H154" fill="none" stroke="#b4353a" stroke-width="1.4" marker-end="url(#arr)" />
+              <path d="M126 100 H146 V148 H154" fill="none" stroke="#b4353a" stroke-width="1.4" marker-end="url(#arr)" />
+              <path d="M266 52 L276 52 V100 H286" fill="none" stroke="#b4353a" stroke-width="1.4" marker-end="url(#arr)" />
+              <path d="M266 148 L276 148 V100 H286" fill="none" stroke="#b4353a" stroke-width="1.4" marker-end="url(#arr)" />
+              <text x="24" y="188" fill="#4b5567" font-size="12" font-family="IBM Plex Sans, sans-serif">Finance surfaces cash, risk & compliance early.</text>
+            </svg>
+            <p class="callout">Plan several steps — one board-style meeting rarely equals a Japan decision.</p>
+          </div>
+          <div class="diagram-card">
+            <h4>EU pace vs JP alignment</h4>
+            <svg class="ringi-svg" viewBox="0 0 420 200" xmlns="http://www.w3.org/2000/svg">
+              <rect x="24" y="36" width="372" height="52" rx="3" fill="#fafbfc" stroke="#0c1f3320" />
+              <rect x="24" y="112" width="372" height="52" rx="3" fill="#fafbfc" stroke="#0c1f3320" />
+              <rect x="24" y="52" width="150" height="20" rx="2" fill="#0c1f33" opacity="0.85" />
+              <rect x="24" y="128" width="268" height="20" rx="2" fill="#b4353a" opacity="0.85" />
+              <text x="40" y="67" fill="#ffffff" font-size="12" font-family="IBM Plex Sans, sans-serif" font-weight="600">HQ: decide → align</text>
+              <text x="40" y="143" fill="#ffffff" font-size="12" font-family="IBM Plex Sans, sans-serif" font-weight="600">JP: align → decide → execute</text>
+              <text x="318" y="67" fill="#4b5567" font-size="12" font-family="IBM Plex Sans, sans-serif">short front-end</text>
+              <text x="298" y="143" fill="#4b5567" font-size="12" font-family="IBM Plex Sans, sans-serif">long front-end</text>
+              <text x="24" y="26" fill="#1e2937" font-size="13" font-weight="600" font-family="IBM Plex Sans, sans-serif">Calendar friction</text>
+              <text x="24" y="182" fill="#4b5567" font-size="12" font-family="IBM Plex Sans, sans-serif">Bridge: shared KPIs and staged approvals tied to cash dates.</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="financial">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-num">03</div>
+          <div>
+            <h2>Financial &amp; operational uniqueness</h2>
+            <p class="sub">Five practical angles HQ should keep on the slide deck.</p>
+          </div>
+        </div>
+        <div class="pill-grid">
+          <article class="pill">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2v20M17 7H9.5a3 3 0 100 6h5a3 3 0 110 6H8"/></svg>
+            </div>
+            <div>
+              <h3>Cash and collections</h3>
+              <p>Payment culture sets working capital — explain DSO and surprises early.</p>
+            </div>
+          </article>
+          <article class="pill">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 14l4-4 4 4 8-8"/><path d="M4 19h16"/></svg>
+            </div>
+            <div>
+              <h3>Pricing and margins</h3>
+              <p>List prices, discounts, and customer tenure interact — inflation alone does not fix spreads.</p>
+            </div>
+          </article>
+          <article class="pill">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h16"/><path d="M8 8l-4 4 4 4"/><path d="M16 16l4-4-4-4"/></svg>
+            </div>
+            <div>
+              <h3>FX and imports</h3>
+              <p>Yen moves and transfer pricing swing landed cost — agree hedge and IC rules.</p>
+            </div>
+          </article>
+          <article class="pill">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 4h9l3 3v13a2 2 0 01-2 2H6a2 2 0 01-2-2V6a2 2 0 012-2z"/><path d="M9 12h6M9 16h6"/></svg>
+            </div>
+            <div>
+              <h3>Evidence and audits</h3>
+              <p>Documentation depth is high — weak files slow approvals and audits.</p>
+            </div>
+          </article>
+          <article class="pill">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 20h16"/><path d="M8 20V10l4-4 4 4v10"/><path d="M10 20v-6h4v6"/></svg>
+            </div>
+            <div>
+              <h3>Capex and forecasting</h3>
+              <p>Large bets need milestones; budgets stay cautious — scenario bridges beat single-point targets.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="role">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-num">04</div>
+          <div>
+            <h2>Finance team role in Japan</h2>
+            <p class="sub">Japan Finance sits between HQ targets and local execution — partner, controls, translator.</p>
+          </div>
+        </div>
+        <div class="diagram-wrap">
+          <div class="diagram-card" style="grid-column: span 2;">
+            <h4>Finance as translator</h4>
+            <svg viewBox="0 0 920 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;">
+              <rect x="32" y="48" width="180" height="100" rx="4" fill="#0c1f33" />
+              <text x="122" y="88" text-anchor="middle" fill="#fafbfc" font-size="14" font-family="IBM Plex Sans, sans-serif" font-weight="600">Italy HQ</text>
+              <text x="122" y="112" text-anchor="middle" fill="#fafbfcb3" font-size="13" font-family="IBM Plex Sans, sans-serif">Governance · targets · capital</text>
+              <rect x="370" y="36" width="180" height="124" rx="4" fill="#eef1f6" stroke="#b4353a" stroke-width="1.5" />
+              <text x="460" y="72" text-anchor="middle" fill="#0c1f33" font-size="14" font-family="IBM Plex Sans, sans-serif" font-weight="600">Japan Finance</text>
+              <text x="460" y="98" text-anchor="middle" fill="#4b5567" font-size="13" font-family="IBM Plex Sans, sans-serif">Partner · controls · scenarios</text>
+              <text x="460" y="124" text-anchor="middle" fill="#4b5567" font-size="13" font-family="IBM Plex Sans, sans-serif">Aligns HQ ↔ ops · compliance story</text>
+              <rect x="708" y="48" width="180" height="100" rx="4" fill="#fafbfc" stroke="#0c1f3325" />
+              <text x="798" y="88" text-anchor="middle" fill="#1e2937" font-size="14" font-family="IBM Plex Sans, sans-serif" font-weight="600">Japan Operations</text>
+              <text x="798" y="112" text-anchor="middle" fill="#4b5567" font-size="13" font-family="IBM Plex Sans, sans-serif">Commercial · SCM · quality</text>
+              <path d="M212 98 H350" stroke="#b4353a" stroke-width="1.6" />
+              <polygon points="350,98 340,93 340,103" fill="#b4353a" />
+              <path d="M550 98 H690" stroke="#b4353a" stroke-width="1.6" />
+              <polygon points="690,98 680,93 680,103" fill="#b4353a" />
+              <text x="460" y="184" text-anchor="middle" fill="#4b5567" font-size="13" font-family="IBM Plex Sans, sans-serif">Fewer escalations, smoother execution after alignment, cleaner audits</text>
+            </svg>
+          </div>
+        </div>
+        <div class="pill-grid" style="margin-top:14px;">
+          <article class="pill">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="8" cy="9" r="2"/><circle cx="16" cy="9" r="2"/><circle cx="12" cy="15" r="2"/><path d="M6 18h12"/></svg>
+            </div>
+            <div>
+              <h3>Make trade-offs visible</h3>
+              <p>Clear numbers before Ringi shorten queues — alignment needs something concrete to discuss.</p>
+            </div>
+          </article>
+          <article class="pill">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22s8-4 8-10V6l-8-4-8 4v6c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div>
+              <h3>Own the operational risks</h3>
+              <p>Cash, credit, customs, tax filings — flag early so commercial choices stay feasible.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="challenges">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-num">05</div>
+          <div>
+            <h2>Typical HQ ↔ Japan friction</h2>
+            <p class="sub">Both sides act rationally — mismatch is timing and transparency, not “bad intent.”</p>
+          </div>
+        </div>
+        <div class="compare">
+          <div class="compare-col hq">
+            <h4>HQ pressure patterns</h4>
+            <ul>
+              <li><span class="dot"></span><span>Wants fast rollout of group programs</span></li>
+              <li><span class="dot"></span><span>Expects frequent, comparable reporting</span></li>
+              <li><span class="dot"></span><span>Gets impatient when Japan misses EU-style deadlines</span></li>
+            </ul>
+          </div>
+          <div class="compare-col jp">
+            <h4>Japan response patterns</h4>
+            <ul>
+              <li><span class="dot"></span><span>Waits for internal alignment before promising HQ</span></li>
+              <li><span class="dot"></span><span>Shares less until the story is settled</span></li>
+              <li><span class="dot"></span><span>Plans conservatively — behaviour matters as much as macro</span></li>
+            </ul>
+          </div>
+        </div>
+        <p class="callout" style="margin-top:18px;">Fix: weekly facts on cash and milestones, agreed escalation triggers (liquidity, quality, regulatory), and explicit RACI so ownership stays visible.</p>
+      </div>
+    </section>
+
+    <section id="takeaways">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-num">06</div>
+          <div>
+            <h2>Key takeaways for HQ leadership</h2>
+            <p class="sub">Four lines to close the conversation.</p>
+          </div>
+        </div>
+        <div class="takeaway-grid">
+          <div class="takeaway">
+            <span class="label">Rhythm</span>
+            <p>Front-load alignment — finance owns a realistic timeline for both HQ and Japan.</p>
+          </div>
+          <div class="takeaway">
+            <span class="label">Trust</span>
+            <p>Trust lowers the cost of quality and price disputes — it complements discipline.</p>
+          </div>
+          <div class="takeaway">
+            <span class="label">Horizon</span>
+            <p>Relationships pay back over years — KPIs should not be only quarterly.</p>
+          </div>
+          <div class="takeaway">
+            <span class="label">Leadership</span>
+            <p>Empower local leaders with context and a clear story upward to the Board.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-row">
+      <div><strong>Japan Business Context</strong> — One-page executive briefing</div>
+      <div>CFO / leadership · Strategic framing</div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var sections = ["environment", "communication", "financial", "role", "challenges", "takeaways"];
+      var buttons = document.querySelectorAll(".progress-nav button");
+      var obsOpts = { root: null, rootMargin: "-45% 0px -45% 0px", threshold: 0 };
+
+      function setActive(id) {
+        buttons.forEach(function (btn) {
+          btn.classList.toggle("active", btn.getAttribute("data-target") === id);
+        });
+      }
+
+      if ("IntersectionObserver" in window) {
+        sections.forEach(function (id) {
+          var el = document.getElementById(id);
+          if (!el) return;
+          var io = new IntersectionObserver(function (entries) {
+            entries.forEach(function (en) {
+              if (en.isIntersecting) setActive(id);
+            });
+          }, obsOpts);
+          io.observe(el);
+        });
+      }
+
+      buttons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var id = btn.getAttribute("data-target");
+          var target = document.getElementById(id);
+          if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
