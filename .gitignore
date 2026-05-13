@@ -1,2 +1,6 @@
 # Office lock files
 ~$*
+
+# Presentations & generator (not synced to GitHub)
+*.pptx
+generate_briefing_ppt.py
